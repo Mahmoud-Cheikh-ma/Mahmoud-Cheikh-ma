@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1f2e"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+</defs>
+<style>
+.t{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}
+.e{stroke:#30363d;stroke-width:1.2}
+.s{stroke:#bc8cff;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:10 200;stroke-dashoffset:210;animation:f 3s linear infinite}
+.n{fill:#0d1117;stroke:#58a6ff;stroke-width:2.5;animation:p 2.4s ease-in-out infinite}
+.c{animation:b 1s steps(1) infinite}
+@keyframes f{from{stroke-dashoffset:210}to{stroke-dashoffset:0}}
+@keyframes p{0%,100%{fill:#0d1117}50%{fill:#58a6ff}}
+@keyframes b{50%{opacity:0}}
+</style>
+<rect width="900" height="220" rx="14" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="#30363d"/>
+<text x="40" y="62" class="t" fill="#7d8590" font-size="15">$ python -c "import mahmoud"</text>
+<text x="40" y="112" class="t" fill="#e6edf3" font-size="40" font-weight="700">Mahmoud Cheikh</text>
+<text x="40" y="146" class="t" fill="url(#acc)" font-size="18" font-weight="600">AI &amp; Data Engineering student · EMSI</text>
+<text x="40" y="180" class="t" fill="#3fb950" font-size="14">&gt;&gt;&gt; model loaded · training in progress <tspan class="c">▌</tspan></text>
+<line class="e" x1="620" y1="60" x2="720" y2="45"/>
+<line class="e" x1="620" y1="60" x2="720" y2="85"/>
+<line class="e" x1="620" y1="60" x2="720" y2="135"/>
+<line class="e" x1="620" y1="60" x2="720" y2="175"/>
+<line class="e" x1="620" y1="110" x2="720" y2="45"/>
+<line class="e" x1="620" y1="110" x2="720" y2="85"/>
+<line class="e" x1="620" y1="110" x2="720" y2="135"/>
+<line class="e" x1="620" y1="110" x2="720" y2="175"/>
+<line class="e" x1="620" y1="160" x2="720" y2="45"/>
+<line class="e" x1="620" y1="160" x2="720" y2="85"/>
+<line class="e" x1="620" y1="160" x2="720" y2="135"/>
+<line class="e" x1="620" y1="160" x2="720" y2="175"/>
+<line class="e" x1="720" y1="45" x2="820" y2="90"/>
+<line class="e" x1="720" y1="45" x2="820" y2="130"/>
+<line class="e" x1="720" y1="85" x2="820" y2="90"/>
+<line class="e" x1="720" y1="85" x2="820" y2="130"/>
+<line class="e" x1="720" y1="135" x2="820" y2="90"/>
+<line class="e" x1="720" y1="135" x2="820" y2="130"/>
+<line class="e" x1="720" y1="175" x2="820" y2="90"/>
+<line class="e" x1="720" y1="175" x2="820" y2="130"/>
+<line class="s" style="animation-delay:0s" x1="620" y1="60" x2="720" y2="85"/>
+<line class="s" style="animation-delay:0.6s" x1="620" y1="110" x2="720" y2="135"/>
+<line class="s" style="animation-delay:1.2s" x1="620" y1="160" x2="720" y2="175"/>
+<line class="s" style="animation-delay:1.8s" x1="620" y1="110" x2="720" y2="45"/>
+<line class="s" style="animation-delay:1.2s" x1="720" y1="85" x2="820" y2="90"/>
+<line class="s" style="animation-delay:1.8s" x1="720" y1="135" x2="820" y2="130"/>
+<line class="s" style="animation-delay:2.4s" x1="720" y1="45" x2="820" y2="90"/>
+<line class="s" style="animation-delay:0.6s" x1="720" y1="175" x2="820" y2="130"/>
+<circle class="n" style="animation-delay:0.00s" cx="620" cy="60" r="7"/>
+<circle class="n" style="animation-delay:0.27s" cx="620" cy="110" r="7"/>
+<circle class="n" style="animation-delay:0.54s" cx="620" cy="160" r="7"/>
+<circle class="n" style="animation-delay:0.81s" cx="720" cy="45" r="7"/>
+<circle class="n" style="animation-delay:1.08s" cx="720" cy="85" r="7"/>
+<circle class="n" style="animation-delay:1.35s" cx="720" cy="135" r="7"/>
+<circle class="n" style="animation-delay:1.62s" cx="720" cy="175" r="7"/>
+<circle class="n" style="animation-delay:1.89s" cx="820" cy="90" r="7"/>
+<circle class="n" style="animation-delay:2.16s" cx="820" cy="130" r="7"/>
+<text x="720" y="205" class="t" fill="#7d8590" font-size="11" text-anchor="middle">input → hidden → output</text>
+</svg>
