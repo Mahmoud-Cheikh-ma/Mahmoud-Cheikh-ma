@@ -6,7 +6,7 @@ Hi, I'm Mahmoud 👋 a 4th-year engineering student at **EMSI Marrakech** (AI & 
 
 - **[SmartParking](https://github.com/Mahmoud-Cheikh-ma/SmartParking)**: C# / .NET desktop app for parking spots, reservations and payments
 - **[Hotel Booking](https://github.com/qamarmaarouf60-cpu/hotel-booking.git)**: machine learning platform for hotel bookings (team project)
-- **Big Data on GCP**: Hadoop analytics pipeline on Dataproc and HDFS *(coming soon)*
+- **[inventory-app](https://github.com/ikrammountassi-IT/inventory-app.git)**: Java inventory and warehouse management app (team project)
 - **[LeafCare AI](https://github.com/Mahmoud-Cheikh-ma/leafCare-AI)**: deep learning app that detects plant leaf diseases (team project)
 
 ### 🛠️ Stack
